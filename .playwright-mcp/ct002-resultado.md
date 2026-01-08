@@ -1,0 +1,109 @@
+### Page state
+- Page URL: https://babyrefil.vercel.app/subscribe
+- Page Title: BabyRefil - Clube de Assinatura de Fraldas
+- Page Snapshot:
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e224]:
+    - banner [ref=e225]:
+      - link "BabyRefil" [ref=e227] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e228]:
+          - img [ref=e229]
+          - generic [ref=e232]: BabyRefil
+    - main [ref=e233]:
+      - generic [ref=e234]:
+        - generic [ref=e236]:
+          - generic [ref=e238]:
+            - img [ref=e366]
+            - paragraph [ref=e241]: Plano
+          - generic [ref=e244]:
+            - img [ref=e388]
+            - paragraph [ref=e247]: Recorrência
+          - generic [ref=e250]:
+            - img [ref=e461]
+            - paragraph [ref=e253]: Dados
+          - generic [ref=e256]:
+            - generic [ref=e258]: "4"
+            - paragraph [ref=e259]: Pagamento
+        - generic [ref=e463]:
+          - generic [ref=e465]:
+            - generic [ref=e467]: Resumo do Pedido
+            - generic [ref=e468]:
+              - generic [ref=e469]:
+                - generic [ref=e470]: Plano
+                - generic [ref=e471]: Plano Essencial
+              - generic [ref=e472]:
+                - generic [ref=e473]: Recorrência
+                - generic [ref=e474]: mensal
+              - generic [ref=e475]:
+                - generic [ref=e476]: Total
+                - generic [ref=e477]: R$ 119,90/entrega
+          - generic [ref=e479]:
+            - generic [ref=e480]:
+              - generic [ref=e481]: Pagamento
+              - generic [ref=e482]:
+                - img [ref=e483]
+                - generic [ref=e486]: Pagamento seguro e criptografado
+            - generic [ref=e487]:
+              - generic [ref=e488]:
+                - img "Visa" [ref=e489]
+                - img "Mastercard" [ref=e493]
+                - img "Elo" [ref=e499]
+                - img "American Express" [ref=e504]
+              - generic [ref=e508]:
+                - generic [ref=e509]:
+                  - text: Número do Cartão
+                  - textbox "Número do Cartão" [ref=e510]:
+                    - /placeholder: 0000 0000 0000 0000
+                    - text: 5555 5555 5555 4444
+                - generic [ref=e511]:
+                  - text: Nome no Cartão
+                  - textbox "Nome no Cartão" [ref=e512]: João Silva
+                - generic [ref=e513]:
+                  - generic [ref=e514]:
+                    - text: Validade
+                    - textbox "Validade" [ref=e515]:
+                      - /placeholder: MM/AA
+                      - text: 12/25
+                  - generic [ref=e516]:
+                    - text: CVV
+                    - textbox "CVV" [ref=e517]: "182"
+                - generic [ref=e518]:
+                  - text: CPF do Titular
+                  - textbox "CPF do Titular" [ref=e519]:
+                    - /placeholder: 000.000.000-00
+                    - text: 123.456.789-00
+                - generic [ref=e520]:
+                  - button "Voltar" [ref=e521] [cursor=pointer]:
+                    - img
+                    - text: Voltar
+                  - button "Finalizar Assinatura" [active] [ref=e522] [cursor=pointer]:
+                    - img
+                    - text: Finalizar Assinatura
+    - contentinfo [ref=e348]:
+      - generic [ref=e350]:
+        - paragraph [ref=e351]: © 2025 BabyRefil by Papito.
+        - generic [ref=e352]:
+          - link "Facebook" [ref=e353] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e354]: Facebook
+            - img [ref=e355]
+          - link "Instagram" [ref=e357] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e358]: Instagram
+            - img [ref=e359]
+          - link "Twitter" [ref=e362] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e363]: Twitter
+            - img [ref=e364]
+  - region "Notifications (F8)":
+    - list [ref=e524]:
+      - listitem [ref=e525]:
+        - generic [ref=e526]:
+          - generic [ref=e527]: Pagamento Recusado
+          - generic [ref=e528]: Não foi possível validar os dados do cartão. Verifique a data de validade.
+        - button [ref=e529] [cursor=pointer]:
+          - img [ref=e530]
+  - alert [ref=e223]
+```
